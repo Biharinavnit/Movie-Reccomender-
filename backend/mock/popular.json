@@ -1,0 +1,62 @@
+[
+  {
+    "id": 101,
+    "title": "Avatar",
+    "poster_path": "/jRXYjXNq0Cs2TcJjLkki24MLp7u.jpg",
+    "backdrop_path": "/7XbiC7Yl9w9ybB2WlOPajYm7S67.jpg",
+    "release_date": "2009-12-18",
+    "vote_average": 7.8,
+    "overview": "A marine on an alien planet...",
+    "trailerKey": "5PSNL1qE6VY"
+  },
+  {
+    "id": 102,
+    "title": "Interstellar",
+    "poster_path": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "backdrop_path": "/nqSgYsZ3sAjs6ge0t50E04NzH1F.jpg",
+    "release_date": "2014-11-07",
+    "vote_average": 8.6,
+    "overview": "A team travels through a wormhole to save mankind.",
+    "trailerKey": "zSWdZVtXT7E"
+  },
+  {
+    "id": 103,
+    "title": "Inception",
+    "poster_path": "/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+    "backdrop_path": "/s3TBrRGB1iav7gFOCNx3H31MoES.jpg",
+    "release_date": "2010-07-16",
+    "vote_average": 8.8,
+    "overview": "A thief who steals corporate secrets through dream-sharing technology.",
+    "trailerKey": "YoHD9XEInc0"
+  },
+  {
+    "id": 104,
+    "title": "The Dark Knight",
+    "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "backdrop_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "release_date": "2008-07-18",
+    "vote_average": 9.0,
+    "overview": "Batman faces the Joker, a criminal mastermind.",
+    "trailerKey": "EXeTwQWrcwY"
+  },
+  {
+    "id": 105,
+    "title": "The Matrix",
+    "poster_path": "/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+    "backdrop_path": "/8bMlUlD7iV9p9hJOs6DzS5H2AFH.jpg",
+    "release_date": "1999-03-31",
+    "vote_average": 8.7,
+    "overview": "A hacker discovers the reality he lives in is a simulation.",
+    "trailerKey": "vKQi3bBA1y8"
+  },
+  {
+    "id": 106,
+    "title": "Titanic",
+    "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "backdrop_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "release_date": "1997-12-19",
+    "vote_average": 7.9,
+    "overview": "A love story unfolds on the ill-fated Titanic voyage.",
+    "trailerKey": "kVrqfYjkTdM"
+  }
+]
